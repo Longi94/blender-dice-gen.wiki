@@ -20,5 +20,10 @@ This page describes in detail what each property does when generating the meshes
 | Base Height | D4Crystal | Float | 14 | The height of the faces of the D4 crystal. |
 | Point Height | D4Crystal | Float | 7 | The height of the pyramids at the ends of the D4 crystal. |
 | Edge2edge Length | D4Shard | Float | 12 | Distance between two opposite horizontal edges of the D4 shard. |
+| Top Point Height | D4Shard | Float | 0.75 | |
+| Bottom Point Height | D4Shard | Float | 1.75 | |
+| Number V Offset | D4Shard, D10, D100 | Float | Varies | |
+| Height | D10, D100 | Float | 0.33 | |
+
 
 TODO add rest of the properties
