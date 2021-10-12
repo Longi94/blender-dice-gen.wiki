@@ -14,6 +14,11 @@ This page describes in detail what each property does when generating the meshes
 | Bar Width | D6, D8, D10, D12, D20 | Float | 1.0 | Scales the width of the underline. E.g. 1.0 will set the width of the bar to be equal to the width of the number. 2.0 will double it. |
 | Bar Space | D6, D8, D10, D12, D20 | Float | 1.0 | Scales the space between the underline orientation indicator and the number. |
 | Center Align Bar | D6, D8, D10, D12, D20 | Boolean | true | If false, the underline is ignored when centering the number on the die face. |
+| Face2face Length | D4Crystal, D6, D8, D10, D100, D12, D20 | Float | Varies | Defines the size of the dice. This is the distance between two opposite faces of a die. |
+| Face2point Length | D4 | Float | 20 | Defines the size of the standard D4. This is the distance between a point and the opposite face. |
 | Number Center Offset | D4 | Float | 0.5 | Defines how far the numbers are from the center of the face. 0 positions the numbers into the center. 1 positions the numbers on the points of the dice. |
+| Base Height | D4Crystal | Float | 14 | The height of the faces of the D4 crystal. |
+| Point Height | D4Crystal | Float | 7 | The height of the pyramids at the ends of the D4 crystal. |
+| Edge2edge Length | D4Shard | Float | 12 | Distance between two opposite horizontal edges of the D4 shard. |
 
 TODO add rest of the properties
